@@ -1,8 +1,18 @@
 # Terraform
 .terraform/
 *.tfstate
-*.tfstate.backup
+*.tfstate.*
 .terraform.lock.hcl
+crash.log
 
-# Keys (never commit!)
+# Variables
+*.tfvars
+*.tfvars.json
+
+# SSH / keys
 *.pem
+*.key
+
+# OS / editor
+.DS_Store
+*.log
